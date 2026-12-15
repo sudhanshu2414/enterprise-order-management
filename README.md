@@ -1,7 +1,7 @@
-# enterprise-order-management
+# Enterprise-Order-Management
 Enterprise order Management System using java Spring boot and microservices
 
-**Project Vision**
+# **Project Vision**
 The objective of this project is to design and develop a scalable, reliable and secure Enterprise Order Management System using Java, Spring Boot and Microservices architecture.
 
 The system will support the complete order lifecycle, starting from product selection and order placement to inventory reservation, payment processing and customer notification.
